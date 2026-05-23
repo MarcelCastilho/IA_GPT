@@ -15,6 +15,11 @@
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="aprendizados.html">Aprendizados com IA</a></li>
                 <li><a href="projetos.html">Projetos</a></li>
+                <li>
+                    <button id="botao-aparencia">
+                        🌙 Aparência
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -24,13 +29,37 @@
             <h2>Aprendizados com IA</h2>
             <p>Nesta pagina, registro duvidas de programaçao que estudei com apoio de inteligencia artificial</p>
             
+
+         <form class="form-aprendizados" onsubmit="return adicionarAprendizado(event)">
+            <h3>Adicionar novo aprendizado</h3>
+
+            <label for="tema">Tema</label>
+            <select id="tema">
+                <option value="">Selecionar</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+
+            <label for="pergunta">Pergunta</label>
+            <input type="text" id="pergunta" placeholder="Digite sua duvida">
+
+            <label for="resposta">Resposta resumida</label>
+            <textarea id="resposta" placeholder="Resumo da resposta da IA"></textarea>
+
+            <label for="entendimento">O que eu entendi</label>
+            <textarea id="entendimento" placeholder="Explique com as suas palavras"></textarea>
+
+            <button type="submit">Adicionar Aprendizado</button>
+         </form>
+
             <p id="contadorAprendizados"></p>
-            
+
             <div class="filtros">
-                <button onclick="filtroAprendizado('Todos')">Todos</button>
-                <button onclick="filtroAprendizado('HTML')">HTML</button>
-                <button onclick="filtroAprendizado('CSS')">CSS</button>
-                <button onclick="filtroAprendizado('JavaScript')">JavaScript</button>
+                <button onclick="filtrarAprendizados('todos')">Todos</button>
+                <button onclick="filtrarAprendizados('HTML')">HTML</button>
+                <button onclick="filtrarAprendizados('CSS')">CSS</button>
+                <button onclick="filtrarAprendizados('JavaScript')">JavaScript</button>
             </div>
             
             <button onclick="mostrarOcultarAprendizados()" id="botaoAprendizados">
