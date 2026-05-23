@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Marcel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Meu PortFolio</h1>
+           <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="aprendizados.html">Aprendizados com IA</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li>
+    <button id="botao-aparencia">
+        🌙 Aparência
+    </button>
+</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="banner">
+            <img class="foto-perfil" src="img/PERFIL.png" alt="Foto de perfil">
+            <h2>Olá, eu sou Marcel</h2>
+            <p>Estou aprendendo desevolvimento web e criando meu primeiro portifolio</p>
+            <button 
+            type="button" 
+            onclick={alterarTexto()} 
+            id="botaoMensagem">
+            Clique para ver uma mensagem</button>
+            <p id="mensagem"></p>
+        </section>
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>Sou estudante de tecnologia e estou desenvolvendo minhas habilidades em programação</p>
+        </section>
+        <section id="tecnologias">
+            <h2>Tecnologias que estou aprendendo</h2>
+            <p id="tecnologiaSelecionada"></p>
+           <div class="cards">
+            
+    <article onclick="mostrarTecnologias('HTML')" class="card">
+        <img 
+            class="icone-tecnologia" 
+            src="https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png" 
+            alt="Ícone do HTML">
+        <h3>HTML</h3>
+
+        <p>Utilizado para estruturar o conteúdo das páginas</p>
+    </article>
+
+    <article onclick="mostrarTecnologias('CSS')" class="card">
+        <img 
+            class="icone-tecnologia" 
+            src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" 
+            alt="Ícone do CSS">
+        <h3>CSS</h3>
+        <p>Utilizado para estilizar e organizar o visual das páginas</p>
+    </article>
+
+    <article onclick="mostrarTecnologias('JavaScript')" class="card">
+        <img 
+            class="icone-tecnologia" 
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" 
+            alt="Ícone do JavaScript">
+
+        <h3>JavaScript</h3>
+
+        <p>Utilizado para adicionar interatividade nas páginas</p>
+    </article>
+
+</div>
+        </section>
+        <section id="projetos">
+            <h2>Projetos</h2>
+
+            <article class="projeto">
+                <h3>Meu primeiro portfólio</h3>
+                <p>Projeto desenvolvido na primeira aula do curso, utilizando HTML, CSS e JavaScript</p>
+                
+            </article>
+        </section>
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Linkedin: <a href="https://www.linkedin.com" target="_blank">Meu LinkedIn</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Todos os diretos reservados ao Marcel</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+<script>
+
+    const botaoAparencia = document.getElementById('botao-aparencia');
+
+    botaoAparencia.addEventListener('click', function () {
+
+        document.body.classList.toggle('light-mode');
+
+    });
+
+</script>
+
+</body>
+</html>
